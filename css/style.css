@@ -1,0 +1,48 @@
+body {
+  background: #f3f5f8;
+  font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+  color: #1f2937;
+}
+
+.card {
+  border: 0;
+  border-radius: 12px;
+}
+
+#errorBox {
+  font-weight: 600;
+}
+
+.student-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  padding: .6rem .9rem;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  margin-bottom: .5rem;
+}
+
+.student-item:last-child {
+  margin-bottom: 0;
+}
+
+.report-stat {
+  background: #eef2ff;
+  border-radius: 10px;
+  padding: .9rem 1.1rem;
+}
+
+.report-stat .value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #3730a3;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
